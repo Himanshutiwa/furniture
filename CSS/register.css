@@ -1,0 +1,102 @@
+
+.register-container {
+    width: 400px;
+    padding: 25px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    justify-content: center;
+    align-items: center;
+   margin: 30px auto;
+    
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.password-box {
+    position: relative;
+}
+
+.password-box i {
+    position: absolute;
+    right: 12px;
+    top: 14px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Captcha */
+.captcha-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #eee;
+    padding: 10px;
+    border-radius: 8px;
+    margin: 8px 0;
+}
+
+#captcha-text {
+    font-size: 22px;
+    font-weight: bold;
+    color: #005C97;
+    letter-spacing: 3px;
+}
+
+.captcha-box button {
+    padding: 8px 10px;
+    background: #005C97;
+    border: none;
+    border-radius: 6px;
+    color: #fff;
+    cursor: pointer;
+}
+
+.btn-link {
+    width: 100%;
+    padding: 12px;
+    background: #005C97;
+    border: none;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.btn-link:hover {
+    background: #00467f;
+}
+.log{
+    margin-top:15px ;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+/* Shake effect */
+.shake {
+    animation: shake 0.3s ease-in-out 3;
+}
+
+@keyframes shake {
+    0% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    50% { transform: translateX(5px); }
+    75% { transform: translateX(-5px); }
+    100% { transform: translateX(0); }
+}
